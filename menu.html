@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+  <base target="_top">
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>AGS Menu Board</title>
+
+  <!-- Bootstrap -->
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css"
+    rel="stylesheet">
+
+  <!-- Menu CSS -->
+
+  <?!= HtmlService.createHtmlOutputFromFile('menu.css').getContent(); ?>
+
+</head>
+
+<body>
+
+<!-- =====================================================
+BACKGROUND
+====================================================== -->
+
+<div id="backgroundOverlay"></div>
+
+<!-- =====================================================
+HEADER
+====================================================== -->
+
+<header class="menu-header">
+
+    <div class="hotel-name">
+
+        AGS FOODS
+
+    </div>
+
+    <div class="hotel-tagline">
+
+        Pure Vegetarian
+
+    </div>
+
+</header>
+
+<!-- =====================================================
+CURRENT SESSION
+====================================================== -->
+
+<div id="sessionTitle">
+
+    MORNING MENU
+
+</div>
+
+<!-- =====================================================
+MENU GRID
+====================================================== -->
+
+<div
+id="menuGrid"
+class="container-fluid">
+
+</div>
+
+<!-- =====================================================
+FOOTER
+====================================================== -->
+
+<footer>
+
+Fresh • Hygienic • Quality Food
+
+</footer>
+
+<!-- =====================================================
+LOADING
+====================================================== -->
+
+<div
+id="loadingOverlay"
+class="loading-overlay">
+
+<div class="spinner-border text-light">
+
+</div>
+
+</div>
+
+<!-- =====================================================
+BOOTSTRAP
+====================================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- =====================================================
+MENU JS
+====================================================== -->
+
+<?!= HtmlService.createHtmlOutputFromFile("menu.js").getContent(); ?>
+
+</body>
+
+</html>

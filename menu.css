@@ -1,0 +1,344 @@
+/**
+==========================================================
+AGS MENU BOARD V2
+menu.css
+==========================================================
+*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    background:#111;
+    color:#fff;
+
+}
+
+/* ======================================================
+BACKGROUND
+====================================================== */
+
+#backgroundOverlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.60),
+            rgba(0,0,0,.70)
+        );
+
+    z-index:-1;
+
+}
+
+/* ======================================================
+HEADER
+====================================================== */
+
+.menu-header{
+
+    text-align:center;
+
+    padding:20px 10px 5px;
+
+}
+
+.hotel-name{
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+}
+
+.hotel-tagline{
+
+    font-size:1.1rem;
+
+    opacity:.85;
+
+}
+
+/* ======================================================
+SESSION
+====================================================== */
+
+#sessionTitle{
+
+    text-align:center;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    margin:15px 0 25px;
+
+    color:#FFD54F;
+
+}
+
+/* ======================================================
+GRID
+====================================================== */
+
+#menuGrid{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(320px,1fr));
+
+    gap:20px;
+
+    padding:0 25px 25px;
+
+}
+
+/* ======================================================
+CARD
+====================================================== */
+
+.menu-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    background:
+        rgba(255,255,255,.08);
+
+    border-radius:16px;
+
+    padding:18px;
+
+    backdrop-filter:blur(4px);
+
+    min-height:140px;
+
+}
+
+.menu-image{
+
+    width:95px;
+    height:95px;
+
+    flex-shrink:0;
+
+    overflow:hidden;
+
+    border-radius:12px;
+
+    background:#2f2f2f;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.menu-image img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+.menu-image.placeholder{
+
+    font-size:2rem;
+
+    color:#888;
+
+}
+
+/* ======================================================
+CONTENT
+====================================================== */
+
+.menu-content{
+
+    flex:1;
+
+}
+
+.menu-name-kn{
+
+    font-size:1.8rem;
+
+    font-weight:700;
+
+}
+
+.menu-name-en{
+
+    font-size:1.1rem;
+
+    opacity:.9;
+
+    margin-top:6px;
+
+}
+
+.menu-footer{
+
+    margin-top:14px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.menu-price{
+
+    font-size:1.7rem;
+
+    font-weight:700;
+
+    color:#4CAF50;
+
+}
+
+.menu-unit{
+
+    opacity:.75;
+
+    font-size:1rem;
+
+}
+
+/* ======================================================
+FOOTER
+====================================================== */
+
+footer{
+
+    position:fixed;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    text-align:center;
+
+    padding:12px;
+
+    font-size:1rem;
+
+    background:
+        rgba(0,0,0,.45);
+
+}
+
+/* ======================================================
+EMPTY
+====================================================== */
+
+.empty-menu{
+
+    text-align:center;
+
+    width:100%;
+
+    padding-top:120px;
+
+}
+
+.empty-menu h2{
+
+    margin-top:20px;
+
+}
+
+.empty-menu p{
+
+    opacity:.75;
+
+}
+
+/* ======================================================
+LOADING
+====================================================== */
+
+.loading-overlay{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+        rgba(0,0,0,.65);
+
+    z-index:9999;
+
+}
+
+/* ======================================================
+TV (1920x1080)
+====================================================== */
+
+@media (min-width:1600px){
+
+.hotel-name{
+
+    font-size:3.6rem;
+
+}
+
+#sessionTitle{
+
+    font-size:2.5rem;
+
+}
+
+.menu-name-kn{
+
+    font-size:2.1rem;
+
+}
+
+.menu-name-en{
+
+    font-size:1.25rem;
+
+}
+
+.menu-price{
+
+    font-size:2rem;
+
+}
+
+}
